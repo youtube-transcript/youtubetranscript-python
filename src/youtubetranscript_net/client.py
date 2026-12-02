@@ -18,7 +18,7 @@ from typing import Any, Callable, Dict, List, Mapping, NamedTuple, Optional, Seq
 from .errors import YouTubeTranscriptError
 from .models import TranscriptJob, TranscriptResult
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 DEFAULT_BASE_URL = "https://api.youtubetranscript.net"
 USER_AGENT = f"youtubetranscript-net-python/{__version__}"

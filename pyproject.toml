@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "youtubetranscript-net"
-version = "0.1.0"
+version = "0.1.1"
 description = "Python client for the YouTubeTranscript.net API: YouTube transcripts with timestamps."
 readme = "README.md"
 requires-python = ">=3.9"
@@ -27,7 +27,7 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://youtubetranscript.net"
-Documentation = "https://youtubetranscript.net/docs/api"
+Documentation = "https://youtubetranscript.net/api"
 Repository = "https://github.com/youtube-transcript/youtubetranscript-python"
 Issues = "https://github.com/youtube-transcript/youtubetranscript-python/issues"
 

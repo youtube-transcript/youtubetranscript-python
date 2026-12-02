@@ -231,7 +231,7 @@ class HeaderTests(Base):
         self.client().account.usage()
         req = self.server.requests[0]
         self.assertEqual(req.headers["Authorization"], f"Bearer {KEY}")
-        self.assertEqual(req.headers["User-Agent"], "youtubetranscript-net-python/0.1.0")
+        self.assertEqual(req.headers["User-Agent"], "youtubetranscript-net-python/0.1.1")
         self.assertEqual(req.headers["Accept"], "application/json")
         self.assertIsNone(req.headers.get("Content-Type"))
         self.assertIsNone(req.headers.get("Idempotency-Key"))
