@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "youtubetranscript-net"
+version = "0.1.0"
+description = "Python client for the YouTubeTranscript.net API: YouTube transcripts with timestamps."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+keywords = ["youtube", "transcript", "captions", "subtitles", "api"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://youtubetranscript.net"
+Documentation = "https://youtubetranscript.net/docs/api"
+Repository = "https://github.com/youtube-transcript/youtubetranscript-python"
+Issues = "https://github.com/youtube-transcript/youtubetranscript-python/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/youtubetranscript_net"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "examples", "README.md", "LICENSE", "pyproject.toml"]
