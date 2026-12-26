@@ -73,7 +73,7 @@ with open("transcripts.zip", "wb") as f:
 | `batches.retry(batch_id)` | `{"batch", "retried", "credits"}` |
 | `batches.delete(batch_id)` | `{"removed": True}` |
 
-Batches are available once your account has bought a credit pack.
+Batches are available with a subscription or any credit pack.
 
 ### Account
 
