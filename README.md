@@ -10,7 +10,7 @@ pip install youtubetranscript-net
 
 ## Quick start
 
-Create an API key at <https://youtubetranscript.net/account/api-keys> and set it as `YTT_API_KEY`.
+Create an API key at <https://youtubetranscript.net/account/api-keys> and set it as `YTT_API_KEY`. Creating a key needs a [subscription or a credit pack](https://youtubetranscript.net/pricing).
 
 ```python
 from youtubetranscript_net import YouTubeTranscript
